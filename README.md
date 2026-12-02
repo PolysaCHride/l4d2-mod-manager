@@ -1,5 +1,28 @@
 # L4D2 Mod 管理器
 
+<p align="center">
+  <img src="docs/images/app-icon.webp" width="200" alt="L4D2 Mod 管理器图标">
+</p>
+
+<p align="center">
+  <a href="https://github.com/PolysaCHride/l4d2-mod-manager/releases/latest">
+    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows%20x64-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" alt="下载 Windows x64">
+  </a>
+  <a href="https://github.com/PolysaCHride/l4d2-mod-manager/releases/latest">
+    <img src="https://img.shields.io/badge/%E5%85%8D%E5%AE%89%E8%A3%85-%E8%A7%A3%E5%8E%8B%E5%8D%B3%E7%94%A8-444444?style=for-the-badge&logo=7zip&logoColor=white" alt="免安装 解压即用">
+  </a>
+  <a href="https://github.com/PolysaCHride/l4d2-mod-manager">
+    <img src="https://img.shields.io/badge/%E6%BA%90%E7%A0%81-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="源码">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%201803%2B%20%2F%2011-0078D4?logo=windows11&logoColor=white&style=flat-square" alt="Windows 10 1803+ / 11">
+  <img src="https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square" alt="License MIT">
+  <img src="https://img.shields.io/github/v/release/PolysaCHride/l4d2-mod-manager?label=release&color=ff6854&style=flat-square" alt="最新版本">
+  <img src="https://img.shields.io/github/downloads/PolysaCHride/l4d2-mod-manager/total?label=downloads&style=flat-square" alt="下载量">
+</p>
+
 求生之路 2 的 Windows 本地模组管理器。一键整理，自动识别分类，一键启停；支持创意工坊链接、物品 ID 与本地压缩包导入模组。
 
 ## 系统要求
